@@ -2,10 +2,6 @@
 
 **TermTab** is a CLI-styled new tab page for browsers, designed for users who appreciate the aesthetics and functionality of command-line interfaces. With TermTab, each new tab provides a unique experience that resembles terminal commands, allowing users to navigate and manage their browsing environment effortlessly.
 
-## Custom Project Solutions
-
-For tailored project solutions and business inquiries, please email [contact@sanjaysunil.com](mailto:contact@sanjaysunil.com) or connect with me on [LinkedIn](https://www.linkedin.com/in/sanjaysunil).
-
 ## Features
 
 - **CLI Aesthetic**: A visually appealing interface that mimics a command-line terminal.
@@ -35,4 +31,3 @@ Contributions are welcome! If you have suggestions or improvements, please submi
 ## License
 
 This project is licensed under the MIT License.
-
